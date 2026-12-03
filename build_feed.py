@@ -27,8 +27,13 @@ SHOWS = {
 C = SHOWS[SHOW]
 eps = json.load(open(D + 'episodes.json'))
 def dur(p):
-    s = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p],
-                             capture_output=True, text=True).stdout.strip())
+    try:
+        s = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p],
+                                 capture_output=True, text=True).stdout.strip())
+    except (FileNotFoundError, ValueError):   # no ffprobe (the PyPI ffmpeg fallback, 4 Dec 2026): read "Duration:" from ffmpeg
+        import re
+        e = subprocess.run(['ffmpeg', '-i', p], capture_output=True, text=True).stderr
+        h, m, sec = re.search(r'Duration: (\d+):(\d+):([\d.]+)', e).groups(); s = int(h) * 3600 + int(m) * 60 + float(sec)
     return f"{int(s // 60)}:{int(s % 60):02d}"
 # Seasons = weeks (Patrick, 3 Nov 2026: "each week should be split into a season"). Monday to Sunday, Sydney time.
 # Season 1 = the week of Mon 19 Oct 2026. Episode numbers restart each season (S3 E1, S3 E2 ...), in date order.
