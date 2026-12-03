@@ -1,13 +1,10 @@
 {
- "job": "jobs/0103-news-2026-12-03.json",
- "ok": true,
- "files": [
-  "acta-2026-12-03.mp3"
- ],
- "minutes": 29.0,
+ "job": "jobs/0104-news-2026-12-04.json",
+ "ok": false,
+ "error": "CalledProcessError(1, ['/usr/bin/python', 'build_feed.py', 'https://pjbran.github.io/sermones-feed', 'news'])",
  "log": [
-  "== job jobs/0103-news-2026-12-03.json news",
-  "built news acta-2026-12-03.mp3 29.0 min"
+  "== job jobs/0104-news-2026-12-04.json news",
+  "Traceback (most recent call last):\n  File \"/home/runner/work/sermones-feed/sermones-feed/pipeline/run_jobs.py\", line 1231, in main\n    res.update({'audition': run_audition, 'test': run_test, 'drill': run_drill, 'migrate': run_migrate, 'credits': run_credits, 'to_pages': run_to_pages, 'voice_samples': run_voice_samples, 'bible': run_bible, 'redo_latin': run_redo_latin, 'merge': run_merge, 'kids': run_kids, 'grammar': run_grammar, 'speed_samples': run_speed_samples, 'news': run_news, 'book': run_book}.get(job['type'], run_episode)(job)); res['ok'] = True\n               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"/home/runner/work/sermones-feed/sermones-feed/pipeline/run_jobs.py\", line 525, in run_news\n    subprocess.run([sys.executable, 'build_feed.py', BASE, 'news'], check=True)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/subprocess.py\", line 578, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['/usr/bin/python', 'build_feed.py', 'https://pjbran.github.io/sermones-feed', 'news']' returned non-zero exit status 1.\n"
  ],
- "at": "2026-12-02T19:04:13+00:00"
+ "at": "2026-12-03T18:54:46+00:00"
 }
