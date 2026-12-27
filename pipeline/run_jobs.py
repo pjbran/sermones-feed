@@ -803,6 +803,12 @@ def run_lesson(job):
         seq += build(True)
     voice, ev = audio.sequence(seq); p1 = round(ev[n1 - 1][1] / 60, 1); del seq
     x = audio.mix_music_lean(voice, ev, MUSIC.get(job.get('music', 'v5')), job.get('music_level_db', -9), job.get('music_dip_db', 7))
+    if job.get('replaces'):   # a redo under a new file name (podcast apps fetch it again): the old track leaves the feed and the site
+        old = job['replaces']; eps = json.load(open('episodes.json'))
+        json.dump([e for e in eps if e['file'] != old], open('episodes.json', 'w'), indent=1, ensure_ascii=False)
+        for q in ('episodes/' + old, 'episodes/' + old[:-4] + '-cover.jpg'):
+            if os.path.exists(q):
+                os.remove(q)
     fn = save_track(x, job['slug'], job['title'], job.get('summary', ''))
     return {'files': [fn], 'minutes': round(len(x) / audio.SR / 60, 1), 'minutes_pass1': p1}
 

@@ -1,6 +1,6 @@
 # Ladder 19 · Deutsch: the first GERMAN ladder (27 Dec 2026). His ask: English -> German useful sentences as a dialogue,
 # in pyramids; after every 20-40 sentences a short story with the same words; common words + his own card words; 30-60 min.
-# F = woman (Kerstin), M = man (Thorsten). Targets = his most missed cards, 14 days to 27 Dec.
+# F and M (the two speakers) = the same woman, Kerstin (27 Dec 16:28: the man cannot be heard on the iPhone speaker). Targets = his most missed cards, 14 days to 27 Dec.
 # Kinds: ['en', English] | ['t', English, German, who] = title | ['p', English, German, who]
 import json, re, collections, sys
 L = []; PEAKS = []; W = 'F'
@@ -307,7 +307,7 @@ g, e = sum(len(words(d)) for d in de), sum(len(x[1].split()) for x in L)
 print(len(L), 'lines;', g, 'German words,', e, 'English;', len(c), 'different; estimate', round((2 * g + e) * .0062, 1), 'min')
 print('once only:', ' '.join(w for w, n in c.items() if n == 1))
 if len(sys.argv) > 1:
-    json.dump({'type': 'lesson', 'lang': 'de', 'voices_de': {'F': 'de_DE-kerstin-low', 'M': 'de_DE-thorsten-medium'}, 'music': 'v5',
-      'slug': 'leiter-19-licht-am-see', 'title': 'Ladder 19 · Deutsch · Das Licht am See (5 dialogues + a story)',
+    json.dump({'type': 'lesson', 'lang': 'de', 'voices_de': {'F': 'de_DE-kerstin-low', 'M': 'de_DE-kerstin-low'}, 'music': 'v5',
+      'slug': 'leiter-19-licht-am-see-frau', 'replaces': 'bonus-leiter-19-licht-am-see.mp3', 'title': 'Ladder 19 · Deutsch · Das Licht am See (5 dialogues + a story)',
       'summary': 'The first German ladder. Five dialogues built as pyramids (the weekend, on the way, an honest answer, the storm, the party). After each one: the whole dialogue, then the next part of a story, The Light on the Lake. English → German, then everything again in German only. Built on your most missed cards: ist geblieben, ist gegangen, ist gefahren, hat genommen, gefährlich, natürlich, davon. Free voices.',
       'lines': L}, open(sys.argv[1], 'w'), indent=0, ensure_ascii=False)

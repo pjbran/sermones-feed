@@ -1,0 +1,1781 @@
+{
+"type": "lesson",
+"lang": "de",
+"voices_de": {
+"F": "de_DE-kerstin-low",
+"M": "de_DE-kerstin-low"
+},
+"music": "v5",
+"slug": "leiter-19-licht-am-see-frau",
+"replaces": "bonus-leiter-19-licht-am-see.mp3",
+"title": "Ladder 19 · Deutsch · Das Licht am See (5 dialogues + a story)",
+"summary": "The first German ladder. Five dialogues built as pyramids (the weekend, on the way, an honest answer, the storm, the party). After each one: the whole dialogue, then the next part of a story, The Light on the Lake. English → German, then everything again in German only. Built on your most missed cards: ist geblieben, ist gegangen, ist gefahren, hat genommen, gefährlich, natürlich, davon. Free voices.",
+"lines": [
+[
+"t",
+"Hello, king. Five dialogues and one story.",
+"Hallo, König. Fünf Dialoge und eine Geschichte.",
+"M"
+],
+[
+"en",
+"Set one: the weekend. Grammar: the perfect tense with to be, for movement and for staying."
+],
+[
+"p",
+"Were you at home?",
+"Warst du zu Hause?",
+"F"
+],
+[
+"p",
+"Were you at home at the weekend?",
+"Warst du am Wochenende zu Hause?",
+"F"
+],
+[
+"p",
+"No, I was at the lake.",
+"Nein, ich war am See.",
+"M"
+],
+[
+"p",
+"No, I drove to the lake.",
+"Nein, ich bin zum See gefahren.",
+"M"
+],
+[
+"p",
+"No, I drove to the lake on Saturday.",
+"Nein, ich bin am Samstag zum See gefahren.",
+"M"
+],
+[
+"p",
+"No, I drove to the lake with my mate on Saturday.",
+"Nein, ich bin am Samstag mit meinem Kumpel zum See gefahren.",
+"M"
+],
+[
+"p",
+"I drove to the lake with my mate.",
+"Ich bin mit meinem Kumpel zum See gefahren.",
+"M"
+],
+[
+"p",
+"I drove to the lake.",
+"Ich bin zum See gefahren.",
+"M"
+],
+[
+"p",
+"Did you two stay there?",
+"Seid ihr dort geblieben?",
+"F"
+],
+[
+"p",
+"Did you two stay there for long?",
+"Seid ihr lange dort geblieben?",
+"F"
+],
+[
+"p",
+"How long did you two stay there?",
+"Wie lange seid ihr dort geblieben?",
+"F"
+],
+[
+"p",
+"We stayed there.",
+"Wir sind dort geblieben.",
+"M"
+],
+[
+"p",
+"We stayed there until Sunday.",
+"Wir sind bis Sonntag dort geblieben.",
+"M"
+],
+[
+"p",
+"We stayed there until Sunday because the weather was good.",
+"Wir sind bis Sonntag dort geblieben, weil das Wetter gut war.",
+"M"
+],
+[
+"p",
+"We stayed there because the weather was good.",
+"Wir sind dort geblieben, weil das Wetter gut war.",
+"M"
+],
+[
+"p",
+"We stayed because the weather was good.",
+"Wir sind geblieben, weil das Wetter gut war.",
+"M"
+],
+[
+"p",
+"What did you two do?",
+"Was habt ihr gemacht?",
+"F"
+],
+[
+"p",
+"What did you two do there?",
+"Was habt ihr dort gemacht?",
+"F"
+],
+[
+"p",
+"What did you two do there the whole time?",
+"Was habt ihr dort die ganze Zeit gemacht?",
+"F"
+],
+[
+"p",
+"We went for a walk.",
+"Wir sind spazieren gegangen.",
+"M"
+],
+[
+"p",
+"In the morning we went for a walk.",
+"Am Morgen sind wir spazieren gegangen.",
+"M"
+],
+[
+"p",
+"In the evening we cooked.",
+"Am Abend haben wir gekocht.",
+"M"
+],
+[
+"p",
+"In the evening we cooked outside.",
+"Am Abend haben wir draußen gekocht.",
+"M"
+],
+[
+"p",
+"In the morning we went for a walk, and in the evening we cooked outside.",
+"Am Morgen sind wir spazieren gegangen, und am Abend haben wir draußen gekocht.",
+"M"
+],
+[
+"p",
+"In the evening we cooked outside.",
+"Am Abend haben wir draußen gekocht.",
+"M"
+],
+[
+"p",
+"And you? Did you stay at home?",
+"Und du? Bist du zu Hause geblieben?",
+"M"
+],
+[
+"p",
+"And you? Did you stay at home the whole weekend?",
+"Und du? Bist du das ganze Wochenende zu Hause geblieben?",
+"M"
+],
+[
+"p",
+"Yes, I stayed at home.",
+"Ja, ich bin zu Hause geblieben.",
+"F"
+],
+[
+"p",
+"Yes, I stayed at home because I had visitors.",
+"Ja, ich bin zu Hause geblieben, weil ich Besuch hatte.",
+"F"
+],
+[
+"p",
+"Next weekend I am coming along.",
+"Nächstes Wochenende komme ich mit.",
+"F"
+],
+[
+"p",
+"Yes, I stayed at home, but next weekend I am coming along.",
+"Ja, ich bin zu Hause geblieben, aber nächstes Wochenende komme ich mit.",
+"F"
+],
+[
+"p",
+"Next weekend I am coming along.",
+"Nächstes Wochenende komme ich mit.",
+"F"
+],
+[
+"t",
+"Now the whole dialogue.",
+"Jetzt der ganze Dialog.",
+"M"
+],
+[
+"p",
+"Were you at home at the weekend?",
+"Warst du am Wochenende zu Hause?",
+"F"
+],
+[
+"p",
+"No, I drove to the lake with my mate on Saturday.",
+"Nein, ich bin am Samstag mit meinem Kumpel zum See gefahren.",
+"M"
+],
+[
+"p",
+"How long did you two stay there?",
+"Wie lange seid ihr dort geblieben?",
+"F"
+],
+[
+"p",
+"We stayed there until Sunday because the weather was good.",
+"Wir sind bis Sonntag dort geblieben, weil das Wetter gut war.",
+"M"
+],
+[
+"p",
+"What did you two do there the whole time?",
+"Was habt ihr dort die ganze Zeit gemacht?",
+"F"
+],
+[
+"p",
+"In the morning we went for a walk, and in the evening we cooked outside.",
+"Am Morgen sind wir spazieren gegangen, und am Abend haben wir draußen gekocht.",
+"M"
+],
+[
+"p",
+"And you? Did you stay at home the whole weekend?",
+"Und du? Bist du das ganze Wochenende zu Hause geblieben?",
+"M"
+],
+[
+"p",
+"Yes, I stayed at home, but next weekend I am coming along.",
+"Ja, ich bin zu Hause geblieben, aber nächstes Wochenende komme ich mit.",
+"F"
+],
+[
+"t",
+"The story. Part one.",
+"Die Geschichte. Teil eins.",
+"M"
+],
+[
+"p",
+"Jonas has four days off.",
+"Jonas hat vier Tage frei.",
+"M"
+],
+[
+"p",
+"On Friday he drove to the lake, because his uncle lives there.",
+"Am Freitag ist er zum See gefahren, weil sein Onkel dort wohnt.",
+"M"
+],
+[
+"p",
+"The house was old, and outside it was already dark.",
+"Das Haus war alt, und draußen war es schon dunkel.",
+"M"
+],
+[
+"p",
+"Uncle Karl? Are you at home?",
+"Onkel Karl? Bist du zu Hause?",
+"M"
+],
+[
+"p",
+"Nobody answered. But on the table there was a letter.",
+"Niemand hat geantwortet. Aber auf dem Tisch war ein Brief.",
+"M"
+],
+[
+"p",
+"Dear Jonas, stay in the house. Just don't go to the lake!",
+"Lieber Jonas, bleib im Haus. Geh bloß nicht zum See!",
+"M"
+],
+[
+"p",
+"So Jonas stayed in the house. For about five minutes.",
+"Also ist Jonas im Haus geblieben. Etwa fünf Minuten lang.",
+"M"
+],
+[
+"p",
+"Then he looked out of the window.",
+"Dann hat er aus dem Fenster geschaut.",
+"M"
+],
+[
+"p",
+"Down there on the lake there was a light.",
+"Da unten auf dem See war ein Licht.",
+"M"
+],
+[
+"p",
+"He went outside, and he went to the water.",
+"Er ist nach draußen gegangen, und er ist zum Wasser gegangen.",
+"M"
+],
+[
+"p",
+"The light was on a small boat.",
+"Das Licht war auf einem kleinen Boot.",
+"M"
+],
+[
+"p",
+"In the boat there was a dog. Only a dog.",
+"Im Boot war ein Hund. Nur ein Hund.",
+"M"
+],
+[
+"p",
+"The dog was very calm. I bet he often goes boating.",
+"Der Hund war sehr ruhig. Er fährt bestimmt oft Boot.",
+"M"
+],
+[
+"p",
+"Then somebody behind Jonas said:",
+"Dann hat jemand hinter Jonas gesagt:",
+"M"
+],
+[
+"p",
+"You did not stay in the house.",
+"Du bist nicht im Haus geblieben.",
+"F"
+],
+[
+"en",
+"Set two: on the way. Grammar: separable verbs. In a main clause the prefix goes to the end. In a subordinate clause it stays on the verb."
+],
+[
+"p",
+"Where are you?",
+"Wo bist du?",
+"F"
+],
+[
+"p",
+"Where are you right now?",
+"Wo bist du gerade?",
+"F"
+],
+[
+"p",
+"I am on the way.",
+"Ich bin unterwegs.",
+"M"
+],
+[
+"p",
+"I am already on the way.",
+"Ich bin schon unterwegs.",
+"M"
+],
+[
+"p",
+"I am already on the way to you.",
+"Ich bin schon unterwegs zu dir.",
+"M"
+],
+[
+"p",
+"I am bringing something along.",
+"Ich bringe etwas mit.",
+"M"
+],
+[
+"p",
+"I am bringing something to eat along.",
+"Ich bringe etwas zu essen mit.",
+"M"
+],
+[
+"p",
+"I am already on the way to you, and I am bringing something to eat along.",
+"Ich bin schon unterwegs zu dir, und ich bringe etwas zu essen mit.",
+"M"
+],
+[
+"p",
+"I am already on the way to you.",
+"Ich bin schon unterwegs zu dir.",
+"M"
+],
+[
+"p",
+"How long do you need?",
+"Wie lange brauchst du?",
+"F"
+],
+[
+"p",
+"How long do you still need?",
+"Wie lange brauchst du noch?",
+"F"
+],
+[
+"p",
+"About how long do you still need?",
+"Wie lange brauchst du etwa noch?",
+"F"
+],
+[
+"p",
+"About twenty minutes.",
+"Etwa zwanzig Minuten.",
+"M"
+],
+[
+"p",
+"I need about twenty minutes.",
+"Ich brauche etwa zwanzig Minuten.",
+"M"
+],
+[
+"p",
+"I still need about twenty minutes.",
+"Ich brauche noch etwa zwanzig Minuten.",
+"M"
+],
+[
+"p",
+"I took the bus.",
+"Ich habe den Bus genommen.",
+"M"
+],
+[
+"p",
+"I took the wrong bus.",
+"Ich habe den falschen Bus genommen.",
+"M"
+],
+[
+"p",
+"I still need about twenty minutes because I took the wrong bus.",
+"Ich brauche noch etwa zwanzig Minuten, weil ich den falschen Bus genommen habe.",
+"M"
+],
+[
+"p",
+"I took the wrong bus.",
+"Ich habe den falschen Bus genommen.",
+"M"
+],
+[
+"p",
+"Is that enough?",
+"Reicht das?",
+"F"
+],
+[
+"p",
+"Will the food be enough?",
+"Reicht das Essen?",
+"F"
+],
+[
+"p",
+"Will the food be enough for everyone?",
+"Reicht das Essen für alle?",
+"F"
+],
+[
+"p",
+"Of course that is enough.",
+"Natürlich reicht das.",
+"M"
+],
+[
+"p",
+"Of course that is enough for everyone.",
+"Natürlich reicht das für alle.",
+"M"
+],
+[
+"p",
+"Of course that is enough for everyone, but I have no bread.",
+"Natürlich reicht das für alle, aber ich habe kein Brot.",
+"M"
+],
+[
+"p",
+"Of course that is enough for everyone, but I have hardly any bread.",
+"Natürlich reicht das für alle, aber ich habe kaum Brot.",
+"M"
+],
+[
+"p",
+"I have hardly any bread.",
+"Ich habe kaum Brot.",
+"M"
+],
+[
+"p",
+"Can you fetch bread?",
+"Kannst du Brot holen?",
+"M"
+],
+[
+"p",
+"Can you quickly fetch bread?",
+"Kannst du schnell Brot holen?",
+"M"
+],
+[
+"p",
+"Can you quickly fetch bread before I arrive?",
+"Kannst du schnell Brot holen, bevor ich ankomme?",
+"M"
+],
+[
+"p",
+"Of course. I'll fetch bread.",
+"Natürlich. Ich hole Brot.",
+"F"
+],
+[
+"p",
+"Of course. I'll fetch bread and something to drink.",
+"Natürlich. Ich hole Brot und etwas zu trinken.",
+"F"
+],
+[
+"p",
+"Of course. I'll fetch bread and something to drink. See you in a moment!",
+"Natürlich. Ich hole Brot und etwas zu trinken. Bis gleich!",
+"F"
+],
+[
+"p",
+"I'll fetch bread. See you in a moment!",
+"Ich hole Brot. Bis gleich!",
+"F"
+],
+[
+"t",
+"Now the whole dialogue.",
+"Jetzt der ganze Dialog.",
+"M"
+],
+[
+"p",
+"Where are you right now?",
+"Wo bist du gerade?",
+"F"
+],
+[
+"p",
+"I am already on the way to you, and I am bringing something to eat along.",
+"Ich bin schon unterwegs zu dir, und ich bringe etwas zu essen mit.",
+"M"
+],
+[
+"p",
+"About how long do you still need?",
+"Wie lange brauchst du etwa noch?",
+"F"
+],
+[
+"p",
+"I still need about twenty minutes because I took the wrong bus.",
+"Ich brauche noch etwa zwanzig Minuten, weil ich den falschen Bus genommen habe.",
+"M"
+],
+[
+"p",
+"Will the food be enough for everyone?",
+"Reicht das Essen für alle?",
+"F"
+],
+[
+"p",
+"Of course that is enough for everyone, but I have hardly any bread.",
+"Natürlich reicht das für alle, aber ich habe kaum Brot.",
+"M"
+],
+[
+"p",
+"Can you quickly fetch bread before I arrive?",
+"Kannst du schnell Brot holen, bevor ich ankomme?",
+"M"
+],
+[
+"p",
+"Of course. I'll fetch bread and something to drink. See you in a moment!",
+"Natürlich. Ich hole Brot und etwas zu trinken. Bis gleich!",
+"F"
+],
+[
+"t",
+"The story. Part two.",
+"Die Geschichte. Teil zwei.",
+"M"
+],
+[
+"p",
+"Behind Jonas there was an old woman.",
+"Hinter Jonas war eine alte Frau.",
+"M"
+],
+[
+"p",
+"It was Mrs Vogel, his uncle's neighbour.",
+"Das war Frau Vogel, die Nachbarin von seinem Onkel.",
+"M"
+],
+[
+"p",
+"She had a coat, a big hat and hardly any time.",
+"Sie hatte einen Mantel, einen großen Hut und kaum Zeit.",
+"M"
+],
+[
+"p",
+"Your uncle took the boat. That was about three hours ago.",
+"Dein Onkel hat das Boot genommen. Das war vor etwa drei Stunden.",
+"F"
+],
+[
+"p",
+"He went to the island. Only the dog came back with the boat.",
+"Er ist zur Insel gefahren. Nur der Hund ist mit dem Boot zurückgekommen.",
+"F"
+],
+[
+"p",
+"The dog looked at the water and said nothing.",
+"Der Hund hat auf das Wasser geschaut und nichts gesagt.",
+"M"
+],
+[
+"p",
+"Have you rung him?",
+"Haben Sie ihn angerufen?",
+"M"
+],
+[
+"p",
+"Of course. But his mobile is in his kitchen.",
+"Natürlich. Aber sein Handy ist in seiner Küche.",
+"F"
+],
+[
+"p",
+"Jonas wanted to go to the island at once.",
+"Jonas wollte sofort zur Insel fahren.",
+"M"
+],
+[
+"p",
+"Will the petrol be enough?",
+"Reicht das Benzin?",
+"M"
+],
+[
+"p",
+"It is enough for the way there. For the way back, hardly.",
+"Für die Hinfahrt reicht es. Für die Rückfahrt kaum.",
+"F"
+],
+[
+"p",
+"Jonas fetched his jacket. The dog was already in the boat.",
+"Jonas hat seine Jacke geholt. Der Hund war schon im Boot.",
+"M"
+],
+[
+"p",
+"Then they were on the way.",
+"Dann waren sie unterwegs.",
+"M"
+],
+[
+"p",
+"On the island there was a light too.",
+"Auf der Insel war auch ein Licht.",
+"M"
+],
+[
+"p",
+"And suddenly it was gone.",
+"Und plötzlich war es weg.",
+"M"
+],
+[
+"en",
+"Set three: an honest answer. Grammar: because and if start a subordinate clause, so in German the verb goes to the end."
+],
+[
+"p",
+"How is it going?",
+"Wie läuft es?",
+"F"
+],
+[
+"p",
+"How is it going with your German?",
+"Wie läuft es mit deinem Deutsch?",
+"F"
+],
+[
+"p",
+"Honestly? It is going well.",
+"Ehrlich? Es läuft gut.",
+"M"
+],
+[
+"p",
+"Honestly? It is going better.",
+"Ehrlich? Es läuft besser.",
+"M"
+],
+[
+"p",
+"Honestly? It is somehow going better.",
+"Ehrlich? Es läuft irgendwie besser.",
+"M"
+],
+[
+"p",
+"Honestly? It is somehow going better than I thought.",
+"Ehrlich? Es läuft irgendwie besser, als ich gedacht habe.",
+"M"
+],
+[
+"p",
+"It is going better than I thought.",
+"Es läuft besser, als ich gedacht habe.",
+"M"
+],
+[
+"p",
+"It is going better.",
+"Es läuft besser.",
+"M"
+],
+[
+"p",
+"What is hard?",
+"Was ist schwer?",
+"F"
+],
+[
+"p",
+"What is actually hard?",
+"Was ist eigentlich schwer?",
+"F"
+],
+[
+"p",
+"What is actually hard for you?",
+"Was ist eigentlich schwer für dich?",
+"F"
+],
+[
+"p",
+"The verb is at the end.",
+"Das Verb steht am Ende.",
+"M"
+],
+[
+"p",
+"It is hard because the verb is at the end.",
+"Es ist schwer, weil das Verb am Ende steht.",
+"M"
+],
+[
+"p",
+"It is sometimes hard because the verb is at the end.",
+"Es ist manchmal schwer, weil das Verb am Ende steht.",
+"M"
+],
+[
+"p",
+"It is sometimes hard because the verb is at the end, but I can manage it.",
+"Es ist manchmal schwer, weil das Verb am Ende steht, aber ich schaffe es.",
+"M"
+],
+[
+"p",
+"It is sometimes hard, but I can manage it.",
+"Es ist manchmal schwer, aber ich schaffe es.",
+"M"
+],
+[
+"p",
+"I can manage it.",
+"Ich schaffe es.",
+"M"
+],
+[
+"p",
+"Is it necessary?",
+"Ist es nötig?",
+"F"
+],
+[
+"p",
+"Is it necessary to practise?",
+"Ist es nötig, zu üben?",
+"F"
+],
+[
+"p",
+"Is it necessary to practise every day?",
+"Ist es nötig, jeden Tag zu üben?",
+"F"
+],
+[
+"p",
+"Yes, it is necessary.",
+"Ja, es ist nötig.",
+"M"
+],
+[
+"p",
+"Yes, it is necessary if I want to speak.",
+"Ja, es ist nötig, wenn ich sprechen will.",
+"M"
+],
+[
+"p",
+"Yes, it is necessary if I want to speak well.",
+"Ja, es ist nötig, wenn ich gut sprechen will.",
+"M"
+],
+[
+"p",
+"Yes, it is necessary to practise every day if I want to speak well.",
+"Ja, es ist nötig, jeden Tag zu üben, wenn ich gut sprechen will.",
+"M"
+],
+[
+"p",
+"I practise every day because I want to speak well.",
+"Ich übe jeden Tag, weil ich gut sprechen will.",
+"M"
+],
+[
+"p",
+"I want to speak well.",
+"Ich will gut sprechen.",
+"M"
+],
+[
+"p",
+"Did you understand me?",
+"Hast du mich verstanden?",
+"M"
+],
+[
+"p",
+"Did you understand me just now?",
+"Hast du mich eben verstanden?",
+"M"
+],
+[
+"p",
+"The truth? I understood everything.",
+"Die Wahrheit? Ich habe alles verstanden.",
+"F"
+],
+[
+"p",
+"The truth? I understood almost everything.",
+"Die Wahrheit? Ich habe fast alles verstanden.",
+"F"
+],
+[
+"p",
+"The truth? I understood almost everything, and I am glad.",
+"Die Wahrheit? Ich habe fast alles verstanden, und ich freue mich.",
+"F"
+],
+[
+"p",
+"The truth? I understood almost everything, and I am glad for you.",
+"Die Wahrheit? Ich habe fast alles verstanden, und ich freue mich für dich.",
+"F"
+],
+[
+"p",
+"I am glad for you.",
+"Ich freue mich für dich.",
+"F"
+],
+[
+"p",
+"I am glad.",
+"Ich freue mich.",
+"F"
+],
+[
+"t",
+"Now the whole dialogue.",
+"Jetzt der ganze Dialog.",
+"M"
+],
+[
+"p",
+"How is it going with your German?",
+"Wie läuft es mit deinem Deutsch?",
+"F"
+],
+[
+"p",
+"Honestly? It is somehow going better than I thought.",
+"Ehrlich? Es läuft irgendwie besser, als ich gedacht habe.",
+"M"
+],
+[
+"p",
+"What is actually hard for you?",
+"Was ist eigentlich schwer für dich?",
+"F"
+],
+[
+"p",
+"It is sometimes hard because the verb is at the end, but I can manage it.",
+"Es ist manchmal schwer, weil das Verb am Ende steht, aber ich schaffe es.",
+"M"
+],
+[
+"p",
+"Is it necessary to practise every day?",
+"Ist es nötig, jeden Tag zu üben?",
+"F"
+],
+[
+"p",
+"Yes, it is necessary to practise every day if I want to speak well.",
+"Ja, es ist nötig, jeden Tag zu üben, wenn ich gut sprechen will.",
+"M"
+],
+[
+"p",
+"Did you understand me just now?",
+"Hast du mich eben verstanden?",
+"M"
+],
+[
+"p",
+"The truth? I understood almost everything, and I am glad for you.",
+"Die Wahrheit? Ich habe fast alles verstanden, und ich freue mich für dich.",
+"F"
+],
+[
+"t",
+"The story. Part three.",
+"Die Geschichte. Teil drei.",
+"M"
+],
+[
+"p",
+"The boat was slow, and the lake was big.",
+"Das Boot war langsam, und der See war groß.",
+"M"
+],
+[
+"p",
+"Mrs Vogel was somehow too calm.",
+"Frau Vogel war irgendwie zu ruhig.",
+"M"
+],
+[
+"p",
+"Honestly, are you worried about my uncle?",
+"Mal ehrlich, haben Sie Angst um meinen Onkel?",
+"M"
+],
+[
+"p",
+"Actually, no.",
+"Eigentlich nicht.",
+"F"
+],
+[
+"p",
+"Why not?",
+"Warum nicht?",
+"M"
+],
+[
+"p",
+"The truth is: I cannot lie. That is why I am saying nothing now.",
+"Die Wahrheit ist: Ich kann nicht lügen. Deshalb sage ich jetzt nichts.",
+"F"
+],
+[
+"p",
+"The dog said nothing either.",
+"Der Hund hat auch nichts gesagt.",
+"M"
+],
+[
+"p",
+"Is it dangerous on the island?",
+"Ist es auf der Insel gefährlich?",
+"M"
+],
+[
+"p",
+"Only for the cake. Oh no!",
+"Nur für den Kuchen. Oh nein!",
+"F"
+],
+[
+"p",
+"Which cake?",
+"Welcher Kuchen?",
+"M"
+],
+[
+"p",
+"There is no cake. Forget the cake!",
+"Es gibt keinen Kuchen. Vergiss den Kuchen!",
+"F"
+],
+[
+"p",
+"Jonas understood nothing, but somehow he was hungry now.",
+"Jonas hat nichts verstanden, aber irgendwie hatte er jetzt Hunger.",
+"M"
+],
+[
+"p",
+"Will we make it to the island?",
+"Schaffen wir es bis zur Insel?",
+"M"
+],
+[
+"p",
+"Mrs Vogel looked up. The sky was black.",
+"Frau Vogel hat nach oben geschaut. Der Himmel war schwarz.",
+"M"
+],
+[
+"p",
+"We will make it if no wind comes.",
+"Wir schaffen es, wenn kein Wind kommt.",
+"F"
+],
+[
+"p",
+"The wind came.",
+"Der Wind ist gekommen.",
+"M"
+],
+[
+"en",
+"Set four: the storm. Grammar: word order. After that is why, and after an if clause, the verb comes before the subject."
+],
+[
+"p",
+"What is going on?",
+"Was ist los?",
+"F"
+],
+[
+"p",
+"What is going on down there?",
+"Was ist da unten los?",
+"F"
+],
+[
+"p",
+"The water is dangerous.",
+"Das Wasser ist gefährlich.",
+"M"
+],
+[
+"p",
+"The water is dangerous today.",
+"Das Wasser ist heute gefährlich.",
+"M"
+],
+[
+"p",
+"The water is too dangerous today.",
+"Das Wasser ist heute zu gefährlich.",
+"M"
+],
+[
+"p",
+"The water is too dangerous today because the wind is strong.",
+"Das Wasser ist heute zu gefährlich, weil der Wind stark ist.",
+"M"
+],
+[
+"p",
+"The water is too dangerous today.",
+"Das Wasser ist heute zu gefährlich.",
+"M"
+],
+[
+"p",
+"The water is too dangerous.",
+"Das Wasser ist zu gefährlich.",
+"M"
+],
+[
+"p",
+"Can we go swimming?",
+"Können wir schwimmen gehen?",
+"F"
+],
+[
+"p",
+"Can we go swimming anyway?",
+"Können wir trotzdem schwimmen gehen?",
+"F"
+],
+[
+"p",
+"Just don't go into the water!",
+"Geh bloß nicht ins Wasser!",
+"M"
+],
+[
+"p",
+"Just don't go into the water alone!",
+"Geh bloß nicht allein ins Wasser!",
+"M"
+],
+[
+"p",
+"I came out just now.",
+"Ich bin eben herausgekommen.",
+"M"
+],
+[
+"p",
+"I came out just now because it was dangerous.",
+"Ich bin eben herausgekommen, weil es gefährlich war.",
+"M"
+],
+[
+"p",
+"I came out just now because it was too dangerous.",
+"Ich bin eben herausgekommen, weil es zu gefährlich war.",
+"M"
+],
+[
+"p",
+"Just don't go into the water! I came out just now because it was too dangerous.",
+"Geh bloß nicht ins Wasser! Ich bin eben herausgekommen, weil es zu gefährlich war.",
+"M"
+],
+[
+"p",
+"Just don't go into the water!",
+"Geh bloß nicht ins Wasser!",
+"M"
+],
+[
+"p",
+"And where is your mate?",
+"Und wo ist dein Kumpel?",
+"F"
+],
+[
+"p",
+"And where has your mate gone?",
+"Und wohin ist dein Kumpel gegangen?",
+"F"
+],
+[
+"p",
+"He went up.",
+"Er ist nach oben gegangen.",
+"M"
+],
+[
+"p",
+"He went up to the car.",
+"Er ist nach oben zum Auto gegangen.",
+"M"
+],
+[
+"p",
+"He hates the wind.",
+"Er hasst den Wind.",
+"M"
+],
+[
+"p",
+"He hates the wind. That is why he went up to the car.",
+"Er hasst den Wind. Deshalb ist er nach oben zum Auto gegangen.",
+"M"
+],
+[
+"p",
+"That is why he went up to the car.",
+"Deshalb ist er nach oben zum Auto gegangen.",
+"M"
+],
+[
+"p",
+"That is why he went up.",
+"Deshalb ist er nach oben gegangen.",
+"M"
+],
+[
+"p",
+"What do we do now?",
+"Was machen wir jetzt?",
+"M"
+],
+[
+"p",
+"What do we do if it rains?",
+"Was machen wir, wenn es regnet?",
+"M"
+],
+[
+"p",
+"We drive home.",
+"Wir fahren nach Hause.",
+"F"
+],
+[
+"p",
+"If it rains, we drive home.",
+"Wenn es regnet, fahren wir nach Hause.",
+"F"
+],
+[
+"p",
+"There we have our peace and quiet.",
+"Dort haben wir unsere Ruhe.",
+"F"
+],
+[
+"p",
+"If it rains, we drive home. There we have our peace and quiet.",
+"Wenn es regnet, fahren wir nach Hause. Dort haben wir unsere Ruhe.",
+"F"
+],
+[
+"p",
+"If it rains, we drive home.",
+"Wenn es regnet, fahren wir nach Hause.",
+"F"
+],
+[
+"t",
+"Now the whole dialogue.",
+"Jetzt der ganze Dialog.",
+"M"
+],
+[
+"p",
+"What is going on down there?",
+"Was ist da unten los?",
+"F"
+],
+[
+"p",
+"The water is too dangerous today because the wind is strong.",
+"Das Wasser ist heute zu gefährlich, weil der Wind stark ist.",
+"M"
+],
+[
+"p",
+"Can we go swimming anyway?",
+"Können wir trotzdem schwimmen gehen?",
+"F"
+],
+[
+"p",
+"Just don't go into the water! I came out just now because it was too dangerous.",
+"Geh bloß nicht ins Wasser! Ich bin eben herausgekommen, weil es zu gefährlich war.",
+"M"
+],
+[
+"p",
+"And where has your mate gone?",
+"Und wohin ist dein Kumpel gegangen?",
+"F"
+],
+[
+"p",
+"He hates the wind. That is why he went up to the car.",
+"Er hasst den Wind. Deshalb ist er nach oben zum Auto gegangen.",
+"M"
+],
+[
+"p",
+"What do we do if it rains?",
+"Was machen wir, wenn es regnet?",
+"M"
+],
+[
+"p",
+"If it rains, we drive home. There we have our peace and quiet.",
+"Wenn es regnet, fahren wir nach Hause. Dort haben wir unsere Ruhe.",
+"F"
+],
+[
+"t",
+"The story. Part four.",
+"Die Geschichte. Teil vier.",
+"M"
+],
+[
+"p",
+"Suddenly the water was dangerous.",
+"Plötzlich war das Wasser gefährlich.",
+"M"
+],
+[
+"p",
+"First the wind took the lamp.",
+"Zuerst hat der Wind die Lampe genommen.",
+"M"
+],
+[
+"p",
+"Then it took Mrs Vogel's hat.",
+"Dann hat er den Hut von Frau Vogel genommen.",
+"M"
+],
+[
+"p",
+"I hate the wind!",
+"Ich hasse den Wind!",
+"F"
+],
+[
+"p",
+"Just don't stand up!",
+"Stehen Sie bloß nicht auf!",
+"M"
+],
+[
+"p",
+"Then they had no petrol left.",
+"Dann hatten sie kein Benzin mehr.",
+"M"
+],
+[
+"p",
+"Only the dog stayed calm.",
+"Nur der Hund ist ruhig geblieben.",
+"M"
+],
+[
+"p",
+"He looked at the water, and then he jumped out of the boat.",
+"Er hat auf das Wasser geschaut, und dann ist er aus dem Boot gesprungen.",
+"M"
+],
+[
+"p",
+"No! Stay here!",
+"Nein! Bleib hier!",
+"F"
+],
+[
+"p",
+"But the dog did not swim. He could stand.",
+"Aber der Hund ist nicht geschwommen. Er konnte stehen.",
+"M"
+],
+[
+"p",
+"The water was about thirty centimetres deep.",
+"Das Wasser war etwa dreißig Zentimeter tief.",
+"M"
+],
+[
+"p",
+"They were already at the island.",
+"Sie waren schon an der Insel.",
+"M"
+],
+[
+"p",
+"Jonas said nothing. Mrs Vogel said nothing. Then they went up.",
+"Jonas hat nichts gesagt. Frau Vogel hat nichts gesagt. Dann sind sie nach oben gegangen.",
+"M"
+],
+[
+"p",
+"The dog was faster.",
+"Der Hund war schneller.",
+"M"
+],
+[
+"p",
+"At the top there was an old house, and everything was dark.",
+"Oben war ein altes Haus, und alles war dunkel.",
+"M"
+],
+[
+"p",
+"Jonas opened the door, and somebody said: Now!",
+"Jonas hat die Tür aufgemacht, und jemand hat gesagt: Jetzt!",
+"M"
+],
+[
+"en",
+"Set five: the party. Grammar: the dative case. The verb to belong takes the dative: to me, to us, to whom."
+],
+[
+"p",
+"What are you all celebrating?",
+"Was feiert ihr?",
+"F"
+],
+[
+"p",
+"What are you all celebrating out here?",
+"Was feiert ihr hier draußen?",
+"F"
+],
+[
+"p",
+"Our team won.",
+"Unser Team hat gewonnen.",
+"M"
+],
+[
+"p",
+"Our team finally won.",
+"Unser Team hat endlich gewonnen.",
+"M"
+],
+[
+"p",
+"We are celebrating because our team won.",
+"Wir feiern, weil unser Team gewonnen hat.",
+"M"
+],
+[
+"p",
+"We are celebrating because our team finally won.",
+"Wir feiern, weil unser Team endlich gewonnen hat.",
+"M"
+],
+[
+"p",
+"Our team finally won.",
+"Unser Team hat endlich gewonnen.",
+"M"
+],
+[
+"p",
+"Congratulations!",
+"Herzlichen Glückwunsch!",
+"F"
+],
+[
+"p",
+"Congratulations! Was it hard?",
+"Herzlichen Glückwunsch! War es schwer?",
+"F"
+],
+[
+"p",
+"Congratulations! Was the game hard?",
+"Herzlichen Glückwunsch! War das Spiel schwer?",
+"F"
+],
+[
+"p",
+"We were lucky.",
+"Wir haben Glück gehabt.",
+"M"
+],
+[
+"p",
+"We were very lucky.",
+"Wir haben viel Glück gehabt.",
+"M"
+],
+[
+"p",
+"We played badly.",
+"Wir haben schlecht gespielt.",
+"M"
+],
+[
+"p",
+"Honestly? We played badly.",
+"Ehrlich? Wir haben schlecht gespielt.",
+"M"
+],
+[
+"p",
+"Honestly? We played badly, but we were very lucky.",
+"Ehrlich? Wir haben schlecht gespielt, aber wir haben viel Glück gehabt.",
+"M"
+],
+[
+"p",
+"We were very lucky.",
+"Wir haben viel Glück gehabt.",
+"M"
+],
+[
+"p",
+"Who does the cake belong to?",
+"Wem gehört der Kuchen?",
+"F"
+],
+[
+"p",
+"Who does the big cake belong to?",
+"Wem gehört der große Kuchen?",
+"F"
+],
+[
+"p",
+"It belongs to me.",
+"Er gehört mir.",
+"M"
+],
+[
+"p",
+"It belongs to us.",
+"Er gehört uns.",
+"M"
+],
+[
+"p",
+"It belongs to us, but you may eat some of it.",
+"Er gehört uns, aber du darfst davon essen.",
+"M"
+],
+[
+"p",
+"It belongs to us, but of course you may eat some of it.",
+"Er gehört uns, aber du darfst natürlich davon essen.",
+"M"
+],
+[
+"p",
+"Of course you may eat some of it.",
+"Du darfst natürlich davon essen.",
+"M"
+],
+[
+"p",
+"You may eat some of it.",
+"Du darfst davon essen.",
+"M"
+],
+[
+"p",
+"Are you glad?",
+"Freust du dich?",
+"M"
+],
+[
+"p",
+"Are you glad that you came?",
+"Freust du dich, dass du gekommen bist?",
+"M"
+],
+[
+"p",
+"Yes, I am glad.",
+"Ja, ich freue mich.",
+"F"
+],
+[
+"p",
+"Yes, I am glad that I came.",
+"Ja, ich freue mich, dass ich gekommen bin.",
+"F"
+],
+[
+"p",
+"Yes, I am glad that I did not stay at home.",
+"Ja, ich freue mich, dass ich nicht zu Hause geblieben bin.",
+"F"
+],
+[
+"p",
+"I did not stay at home.",
+"Ich bin nicht zu Hause geblieben.",
+"F"
+],
+[
+"t",
+"Now the whole dialogue.",
+"Jetzt der ganze Dialog.",
+"M"
+],
+[
+"p",
+"What are you all celebrating out here?",
+"Was feiert ihr hier draußen?",
+"F"
+],
+[
+"p",
+"We are celebrating because our team finally won.",
+"Wir feiern, weil unser Team endlich gewonnen hat.",
+"M"
+],
+[
+"p",
+"Congratulations! Was the game hard?",
+"Herzlichen Glückwunsch! War das Spiel schwer?",
+"F"
+],
+[
+"p",
+"Honestly? We played badly, but we were very lucky.",
+"Ehrlich? Wir haben schlecht gespielt, aber wir haben viel Glück gehabt.",
+"M"
+],
+[
+"p",
+"Who does the big cake belong to?",
+"Wem gehört der große Kuchen?",
+"F"
+],
+[
+"p",
+"It belongs to us, but of course you may eat some of it.",
+"Er gehört uns, aber du darfst natürlich davon essen.",
+"M"
+],
+[
+"p",
+"Are you glad that you came?",
+"Freust du dich, dass du gekommen bist?",
+"M"
+],
+[
+"p",
+"Yes, I am glad that I did not stay at home.",
+"Ja, ich freue mich, dass ich nicht zu Hause geblieben bin.",
+"F"
+],
+[
+"t",
+"The story. Part five.",
+"Die Geschichte. Teil fünf.",
+"M"
+],
+[
+"p",
+"Suddenly there was light.",
+"Plötzlich war da Licht.",
+"M"
+],
+[
+"p",
+"Congratulations!",
+"Herzlichen Glückwunsch!",
+"F"
+],
+[
+"p",
+"Uncle Karl was there, and Jonas's friends were there too.",
+"Onkel Karl war da, und die Freunde von Jonas waren auch da.",
+"M"
+],
+[
+"p",
+"It was Jonas's birthday, but he did not think of it.",
+"Jonas hatte Geburtstag, aber er hat nicht daran gedacht.",
+"M"
+],
+[
+"p",
+"You did not stay in the house, Uncle Karl said.",
+"Du bist nicht im Haus geblieben, hat Onkel Karl gesagt.",
+"M"
+],
+[
+"p",
+"Jonas asked: Why didn't you ring?",
+"Jonas hat gefragt: Warum hast du nicht angerufen?",
+"M"
+],
+[
+"p",
+"I wanted to. But my mobile is in the kitchen.",
+"Das wollte ich. Aber mein Handy ist in der Küche.",
+"M"
+],
+[
+"p",
+"Then they wanted to eat the cake, but there was hardly any of it left.",
+"Dann wollten sie den Kuchen essen, aber es war kaum noch etwas davon da.",
+"M"
+],
+[
+"p",
+"The dog looked at the wall.",
+"Der Hund hat an die Wand geschaut.",
+"M"
+],
+[
+"p",
+"Who does this dog actually belong to?",
+"Wem gehört eigentlich dieser Hund?",
+"M"
+],
+[
+"p",
+"He belongs to me. And honestly, today he won.",
+"Er gehört mir. Und ganz ehrlich, heute hat er gewonnen.",
+"F"
+],
+[
+"p",
+"They stayed until the morning, and they celebrated.",
+"Sie sind bis zum Morgen geblieben, und sie haben gefeiert.",
+"M"
+],
+[
+"p",
+"Then Jonas got a small key from Uncle Karl.",
+"Dann hat Jonas von Onkel Karl einen kleinen Schlüssel bekommen.",
+"M"
+],
+[
+"p",
+"What is it for?",
+"Wofür ist der?",
+"M"
+],
+[
+"p",
+"Uncle Karl looked at the lake. That is another story.",
+"Onkel Karl hat auf den See geschaut. Das ist eine andere Geschichte.",
+"M"
+],
+[
+"p1t",
+"Now everything again, in German only.",
+"Jetzt alles noch einmal, nur auf Deutsch.",
+"M"
+]
+]
+}
