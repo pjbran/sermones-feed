@@ -1,0 +1,98 @@
+{
+"type": "voice_lab",
+"name": "german-voice-2",
+"samples": [
+{
+"label": "1 · The voice you have now (Kerstin)",
+"voice": "de_DE-kerstin-low"
+},
+{
+"label": "2 · New woman A",
+"voice": "supertonic:F1"
+},
+{
+"label": "3 · New woman B",
+"voice": "supertonic:F2"
+},
+{
+"label": "4 · New woman C",
+"voice": "supertonic:F3"
+},
+{
+"label": "5 · New woman D",
+"voice": "supertonic:F4"
+},
+{
+"label": "6 · New woman E",
+"voice": "supertonic:F5"
+}
+],
+"pairs": [
+[
+"And you? Did you stay at home the whole weekend?",
+"Und du? Bist du das ganze Wochenende zu Hause geblieben?"
+],
+[
+"We stayed there until Sunday because the weather was good.",
+"Wir sind bis Sonntag dort geblieben, weil das Wetter gut war."
+],
+[
+"Of course that is enough for everyone, but I have hardly any bread.",
+"Natürlich reicht das für alle, aber ich habe kaum Brot."
+],
+[
+"It is sometimes hard because the verb is at the end, but I can manage it.",
+"Es ist manchmal schwer, weil das Verb am Ende steht, aber ich schaffe es."
+],
+[
+"Just don't go into the water! I came out just now because it was too dangerous.",
+"Geh bloß nicht ins Wasser! Ich bin eben herausgekommen, weil es zu gefährlich war."
+],
+[
+"The dog looked at the water and said nothing.",
+"Der Hund hat auf das Wasser geschaut und nichts gesagt."
+]
+],
+"check": [
+"Das war Frau Vogel, die Nachbarin von seinem Onkel.",
+"Es ist schwer, weil das Verb am Ende steht.",
+"Am Freitag ist er zum See gefahren, weil sein Onkel dort wohnt.",
+"Jonas hat nichts verstanden, aber irgendwie hatte er jetzt Hunger.",
+"Deshalb ist er nach oben gegangen.",
+"Du bist nicht im Haus geblieben.",
+"Nächstes Wochenende komme ich mit.",
+"Am Abend haben wir draußen gekocht.",
+"Ich bin mit meinem Kumpel zum See gefahren.",
+"Schaffen wir es bis zur Insel?",
+"Was feiert ihr hier draußen?",
+"Es läuft besser, als ich gedacht habe.",
+"Am Morgen sind wir spazieren gegangen.",
+"Natürlich. Ich hole Brot und etwas zu trinken.",
+"Er hat auf das Wasser geschaut, und dann ist er aus dem Boot gesprungen.",
+"Jonas hat nichts gesagt. Frau Vogel hat nichts gesagt. Dann sind sie nach oben gegangen.",
+"Ich freue mich für dich.",
+"Und plötzlich war es weg.",
+"Wie lange brauchst du etwa noch?",
+"Das Haus war alt, und draußen war es schon dunkel.",
+"Für die Hinfahrt reicht es. Für die Rückfahrt kaum.",
+"Kannst du schnell Brot holen?",
+"Ich bin zum See gefahren.",
+"Jonas wollte sofort zur Insel fahren.",
+"Auf der Insel war auch ein Licht.",
+"Ich brauche noch etwa zwanzig Minuten, weil ich den falschen Bus genommen habe.",
+"Ich bin schon unterwegs zu dir, und ich bringe etwas zu essen mit.",
+"Es ist manchmal schwer, weil das Verb am Ende steht, aber ich schaffe es.",
+"Onkel Karl war da, und die Freunde von Jonas waren auch da.",
+"Mal ehrlich, haben Sie Angst um meinen Onkel?",
+"Ja, ich bin zu Hause geblieben, weil ich Besuch hatte.",
+"Ich übe jeden Tag, weil ich gut sprechen will.",
+"Nur für den Kuchen. Oh nein!",
+"Dann hat er den Hut von Frau Vogel genommen.",
+"Er ist zur Insel gefahren. Nur der Hund ist mit dem Boot zurückgekommen.",
+"Ich brauche etwa zwanzig Minuten.",
+"Aber der Hund ist nicht geschwommen. Er konnte stehen.",
+"Deshalb ist er nach oben zum Auto gegangen.",
+"Wie läuft es mit deinem Deutsch?",
+"Oben war ein altes Haus, und alles war dunkel."
+]
+}

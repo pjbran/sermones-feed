@@ -17,6 +17,8 @@ _VOICES = {}
 
 def say(voice, text, out_wav, length_scale=1.0):
     """Synthesize with the voice kept in memory (much faster than one process per line)."""
+    if voice.startswith('supertonic:'):   # 27 Dec 2026: "supertonic:F1" … F5 (German, 44.1 kHz, free, runs on the CPU)
+        return say_supertonic(voice.split(':')[1], text, out_wav, 1.0 / length_scale)
     import wave
     from piper import PiperVoice, SynthesisConfig
     if voice not in _VOICES:
@@ -27,6 +29,23 @@ def say(voice, text, out_wav, length_scale=1.0):
             v.synthesize_wav(text, wf, syn_config=SynthesisConfig(length_scale=length_scale))
         else:
             v.synthesize_wav(text, wf)
+    return out_wav
+
+
+_ST = {}
+
+
+def say_supertonic(name, text, out_wav, speed=1.0, lang='de'):
+    """Supertonic 3 (open weights, OpenRAIL-M; code MIT). Installed on first use, so other jobs stay fast."""
+    if 'tts' not in _ST:
+        subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'supertonic==1.3.1'], check=True)
+        from supertonic import TTS
+        _ST['tts'] = TTS(auto_download=True)
+    t = _ST['tts']
+    if name not in _ST:
+        _ST[name] = t.get_voice_style(voice_name=name)
+    wav, _ = t.synthesize(text=text, voice_style=_ST[name], total_steps=12, speed=speed, lang=lang)
+    t.save_audio(wav, out_wav)
     return out_wav
 
 

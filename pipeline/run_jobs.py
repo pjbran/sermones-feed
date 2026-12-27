@@ -767,6 +767,49 @@ def save_show_track(x, show, slug, title, summary, bitrate, artist, genre='Relig
     return fn
 
 
+def run_voice_lab(job):
+    """27 Dec 2026 ("The German woman voice is a bit fuzzy too ... any other free options"): free German voices side by side.
+    samples = [{label, voice}], pairs = [[English, German]] (heard on the page), check = [German] (also said and read back
+    by speech recognition: word errors), all free. Writes tests/<name>/ (page + mp3 + results.json). NOT in the feed."""
+    import free_tts, difflib
+    name = job['name']; od = f'tests/{name}'; os.makedirs(od, exist_ok=True); os.makedirs('clips/free', exist_ok=True)
+    subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'faster-whisper'], check=True)
+    from faster_whisper import WhisperModel
+    asr = WhisperModel(job.get('asr', 'small'), device='cpu', compute_type='int8')
+    W = lambda t: re.findall(r'[^\W_]+', t.lower())
+    def raw(voice, text):
+        w = f"clips/free/lab-{hashlib.sha1(f'{voice}|{text}'.encode()).hexdigest()[:16]}.wav"
+        if not os.path.exists(w): free_tts.say(voice, text, w)
+        return w
+    clean = lambda w: audio.norm(audio.trim(audio.load(w), thr_db=-55, pad=0.12))
+    rows, res = [], []
+    for k, smp in enumerate(job['samples'], 1):
+        try:
+            seq = []
+            for e, d in job['pairs']:
+                seq += [(audio.tempo(clean(raw('en_GB-jenny_dioco-medium', e)), ENGLISH_SPEED), 0.45), (clean(raw(smp['voice'], d)), 0.8)]
+            x = audio.sequence(seq, lead=0.3, tail=0.5)[0]; f = f's{k}.mp3'
+            audio.save_mp3(x, f'{od}/{f}', {'title': smp['label']}, bitrate='96k', channels=1)
+            bad, tot, miss, secs = 0, 0, [], 0.0
+            for d in job['check']:
+                w = raw(smp['voice'], d); secs += len(audio.load(w)) / audio.SR
+                got = ' '.join(s.text for s in asr.transcribe(w, language='de', beam_size=5)[0])
+                a, b = W(d), W(got); ok = sum(m.size for m in difflib.SequenceMatcher(None, a, b, False).get_matching_blocks())
+                bad += max(len(a), len(b)) - ok; tot += len(a)
+                if a != b: miss.append([d, got.strip()])
+            res.append({'file': f, **smp, 'word_errors': bad, 'words': tot, 'seconds': round(secs, 1), 'misread': miss}); rows.append((smp['label'], f))
+            log('lab ok:', smp['label'], f'{bad}/{tot} word errors')
+        except Exception as ex:
+            log('lab failed:', smp['label'], repr(ex)[:400])
+    json.dump(res, open(f'{od}/results.json', 'w'), indent=1, ensure_ascii=False)
+    items = ''.join(f'<li><b>{html.escape(l)}</b><br><audio controls preload="none" src="{f}"></audio></li>' for l, f in rows)
+    open(f'{od}/index.html', 'w').write('<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+        '<meta name="robots" content="noindex"><title>German voices</title><style>body{font:18px/1.5 system-ui;max-width:560px;margin:24px auto;padding:0 16px;background:#1f3a38;color:#f4ecdc}'
+        'ol{padding-left:28px}li{margin:0 0 24px}audio{width:100%;margin-top:6px}</style><h1>German voices</h1>' f'<ol>{items}</ol>')
+    if not rows: raise RuntimeError('No sample rendered.')
+    return {'page': f'{BASE}/{od}/', 'samples': len(rows)}
+
+
 def run_lesson(job):
     """27 Dec 2026 (his ask: "English to German useful sentences in the structure of a dialogue ... pyramids ... a short
     story after every set"): a GERMAN lesson with TWO German speakers, free voices. lines = ['en', English] (English only,
@@ -1274,7 +1317,7 @@ def main():
         log('== job', jp, job.get('type'))
         res = {'job': jp, 'ok': False}
         try:
-            res.update({'audition': run_audition, 'test': run_test, 'drill': run_drill, 'migrate': run_migrate, 'credits': run_credits, 'to_pages': run_to_pages, 'voice_samples': run_voice_samples, 'bible': run_bible, 'redo_latin': run_redo_latin, 'merge': run_merge, 'kids': run_kids, 'grammar': run_grammar, 'speed_samples': run_speed_samples, 'news': run_news, 'book': run_book, 'lesson': run_lesson}.get(job['type'], run_episode)(job)); res['ok'] = True
+            res.update({'audition': run_audition, 'test': run_test, 'drill': run_drill, 'migrate': run_migrate, 'credits': run_credits, 'to_pages': run_to_pages, 'voice_samples': run_voice_samples, 'bible': run_bible, 'redo_latin': run_redo_latin, 'merge': run_merge, 'kids': run_kids, 'grammar': run_grammar, 'speed_samples': run_speed_samples, 'news': run_news, 'book': run_book, 'lesson': run_lesson, 'voice_lab': run_voice_lab}.get(job['type'], run_episode)(job)); res['ok'] = True
         except Exception as e:
             res['error'] = repr(e); log(traceback.format_exc())
         res['log'] = el.LOG[-200:]
