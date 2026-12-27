@@ -1,14 +1,16 @@
 {
- "job": "jobs/0129-lesson-leiter-19-frau.json",
- "ok": true,
- "files": [
-  "bonus-leiter-19-licht-am-see-frau.mp3"
- ],
- "minutes": 40.5,
- "minutes_pass1": 25.7,
+ "job": "jobs/0130-voice-lab-german-2.json",
+ "ok": false,
+ "error": "RuntimeError('No sample rendered.')",
  "log": [
-  "== job jobs/0129-lesson-leiter-19-frau.json lesson",
-  "built bonus-leiter-19-licht-am-see-frau.mp3 40.5 min"
+  "== job jobs/0130-voice-lab-german-2.json voice_lab",
+  "lab failed: 1 · The voice you have now (Kerstin) TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")",
+  "lab failed: 2 · New woman A TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")",
+  "lab failed: 3 · New woman B TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")",
+  "lab failed: 4 · New woman C TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")",
+  "lab failed: 5 · New woman D TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")",
+  "lab failed: 6 · New woman E TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")",
+  "Traceback (most recent call last):\n  File \"/home/runner/work/sermones-feed/sermones-feed/pipeline/run_jobs.py\", line 1320, in main\n    res.update({'audition': run_audition, 'test': run_test, 'drill': run_drill, 'migrate': run_migrate, 'credits': run_credits, 'to_pages': run_to_pages, 'voice_samples': run_voice_samples, 'bible': run_bible, 'redo_latin': run_redo_latin, 'merge': run_merge, 'kids': run_kids, 'grammar': run_grammar, 'speed_samples': run_speed_samples, 'news': run_news, 'book': run_book, 'lesson': run_lesson, 'voice_lab': run_voice_lab}.get(job['type'], run_episode)(job)); res['ok'] = True\n               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^\n  File \"/home/runner/work/sermones-feed/sermones-feed/pipeline/run_jobs.py\", line 809, in run_voice_lab\n    if not rows: raise RuntimeError('No sample rendered.')\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: No sample rendered.\n"
  ],
- "at": "2026-12-27T05:35:58+00:00"
+ "at": "2026-12-27T05:46:51+00:00"
 }
