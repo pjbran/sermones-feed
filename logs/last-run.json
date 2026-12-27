@@ -1,14 +1,14 @@
 {
- "job": "jobs/0128-lesson-leiter-19-licht-am-see.json",
+ "job": "jobs/0129-lesson-leiter-19-frau.json",
  "ok": true,
  "files": [
-  "bonus-leiter-19-licht-am-see.mp3"
+  "bonus-leiter-19-licht-am-see-frau.mp3"
  ],
- "minutes": 38.3,
- "minutes_pass1": 24.6,
+ "minutes": 40.5,
+ "minutes_pass1": 25.7,
  "log": [
-  "== job jobs/0128-lesson-leiter-19-licht-am-see.json lesson",
-  "built bonus-leiter-19-licht-am-see.mp3 38.3 min"
+  "== job jobs/0129-lesson-leiter-19-frau.json lesson",
+  "built bonus-leiter-19-licht-am-see-frau.mp3 40.5 min"
  ],
- "at": "2026-12-27T03:31:10+00:00"
+ "at": "2026-12-27T05:35:58+00:00"
 }
