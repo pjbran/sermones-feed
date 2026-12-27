@@ -1,1 +1,206 @@
-[]
+[
+ {
+  "file": "s1.mp3",
+  "label": "1 · The voice you have now (Kerstin)",
+  "voice": "de_DE-kerstin-low",
+  "word_errors": 15,
+  "words": 334,
+  "seconds": 110.7,
+  "misread": [
+   [
+    "Es ist schwer, weil das Verb am Ende steht.",
+    "Es ist schwer, weil das Färb am Ende steht."
+   ],
+   [
+    "Am Freitag ist er zum See gefahren, weil sein Onkel dort wohnt.",
+    "Am Freitag ist er zum Siegefahren, weil sein Onkel dort wohnt."
+   ],
+   [
+    "Ich bin mit meinem Kumpel zum See gefahren.",
+    "Ich bin mit meinem Kumpel zum Sieg gefahren."
+   ],
+   [
+    "Das Haus war alt, und draußen war es schon dunkel.",
+    "Das Haus war eid und draußen war es schon dumm kühl."
+   ],
+   [
+    "Kannst du schnell Brot holen?",
+    "kann zu schnell Brot holen."
+   ],
+   [
+    "Ich bin zum See gefahren.",
+    "Ich bin zu Sie gefahren."
+   ],
+   [
+    "Ich brauche noch etwa zwanzig Minuten, weil ich den falschen Bus genommen habe.",
+    "Ich brauche noch etwa 20 Minuten, weil ich den falschen Bus genommen habe."
+   ],
+   [
+    "Es ist manchmal schwer, weil das Verb am Ende steht, aber ich schaffe es.",
+    "Es ist manchmal schwer, weil das Färb am Ende steht, aber ich schaffe es."
+   ],
+   [
+    "Onkel Karl war da, und die Freunde von Jonas waren auch da.",
+    "Onke Karl war da und die Freunde von Jonas waren auch da."
+   ],
+   [
+    "Ich brauche etwa zwanzig Minuten.",
+    "Ich brauche etwa 20 Minuten."
+   ]
+  ]
+ },
+ {
+  "file": "s2.mp3",
+  "label": "2 · New woman A",
+  "voice": "supertonic:F1",
+  "word_errors": 5,
+  "words": 334,
+  "seconds": 140.5,
+  "misread": [
+   [
+    "Es ist schwer, weil das Verb am Ende steht.",
+    "Es ist schwer, weil das Färb am Ende steht."
+   ],
+   [
+    "Auf der Insel war auch ein Licht.",
+    "Auf der Insel war auch in Licht."
+   ],
+   [
+    "Ich brauche noch etwa zwanzig Minuten, weil ich den falschen Bus genommen habe.",
+    "Ich brauche noch etwa 20 Minuten, weil ich den falschen Bus genommen habe."
+   ],
+   [
+    "Es ist manchmal schwer, weil das Verb am Ende steht, aber ich schaffe es.",
+    "Es ist manchmal schwer, weil das Färb am Ende steht, aber ich schaffe es."
+   ],
+   [
+    "Ich brauche etwa zwanzig Minuten.",
+    "Ich brauche etwa 20 Minuten."
+   ]
+  ]
+ },
+ {
+  "file": "s3.mp3",
+  "label": "3 · New woman B",
+  "voice": "supertonic:F2",
+  "word_errors": 5,
+  "words": 334,
+  "seconds": 132.4,
+  "misread": [
+   [
+    "Es ist schwer, weil das Verb am Ende steht.",
+    "Es ist schwer, weil das Färb am Ende steht."
+   ],
+   [
+    "Ich brauche noch etwa zwanzig Minuten, weil ich den falschen Bus genommen habe.",
+    "Ich brauche noch etwa 20 Minuten, weil ich den falschen Bus genommen habe."
+   ],
+   [
+    "Es ist manchmal schwer, weil das Verb am Ende steht, aber ich schaffe es.",
+    "Es ist manchmal schwer, weil das Fert beim Ende steht, aber ich schaffe es."
+   ],
+   [
+    "Ich brauche etwa zwanzig Minuten.",
+    "Ich brauche etwa 20 Minuten."
+   ]
+  ]
+ },
+ {
+  "file": "s4.mp3",
+  "label": "4 · New woman C",
+  "voice": "supertonic:F3",
+  "word_errors": 5,
+  "words": 334,
+  "seconds": 145.0,
+  "misread": [
+   [
+    "Es ist schwer, weil das Verb am Ende steht.",
+    "Es ist schwer, weil das Färb am Ende steht."
+   ],
+   [
+    "Ich brauche noch etwa zwanzig Minuten, weil ich den falschen Bus genommen habe.",
+    "Ich brauche noch etwa 20 Minuten, weil ich den falschen Bus genommen habe."
+   ],
+   [
+    "Es ist manchmal schwer, weil das Verb am Ende steht, aber ich schaffe es.",
+    "Es ist manchmal schwer, weil das Färb am Ende steht, aber ich schaffe es."
+   ],
+   [
+    "Mal ehrlich, haben Sie Angst um meinen Onkel?",
+    "Mal ehrlich, haben sie Angst um mein Onkel."
+   ],
+   [
+    "Ich brauche etwa zwanzig Minuten.",
+    "Ich brauche etwa 20 Minuten."
+   ]
+  ]
+ },
+ {
+  "file": "s5.mp3",
+  "label": "5 · New woman D",
+  "voice": "supertonic:F4",
+  "word_errors": 5,
+  "words": 334,
+  "seconds": 124.0,
+  "misread": [
+   [
+    "Es ist schwer, weil das Verb am Ende steht.",
+    "Es ist schwer, weil das Färb am Ende steht."
+   ],
+   [
+    "Ich brauche noch etwa zwanzig Minuten, weil ich den falschen Bus genommen habe.",
+    "Ich brauche noch etwa 20 Minuten, weil ich den falschen Bus genommen habe."
+   ],
+   [
+    "Es ist manchmal schwer, weil das Verb am Ende steht, aber ich schaffe es.",
+    "Es ist manchmal schwer, weil das Färb am Ende steht, aber ich schaffe es."
+   ],
+   [
+    "Ich übe jeden Tag, weil ich gut sprechen will.",
+    "Ich über jeden Tag, weil ich gut sprechen will."
+   ],
+   [
+    "Ich brauche etwa zwanzig Minuten.",
+    "Ich brauche etwa 20 Minuten."
+   ]
+  ]
+ },
+ {
+  "file": "s6.mp3",
+  "label": "6 · New woman E",
+  "voice": "supertonic:F5",
+  "word_errors": 10,
+  "words": 334,
+  "seconds": 135.8,
+  "misread": [
+   [
+    "Es ist schwer, weil das Verb am Ende steht.",
+    "Es ist schwer, weil das Färb am Ende steht."
+   ],
+   [
+    "Kannst du schnell Brot holen?",
+    "Kannst du Schnellbrot holen?"
+   ],
+   [
+    "Auf der Insel war auch ein Licht.",
+    "Auf der Insel wauchen Licht."
+   ],
+   [
+    "Ich brauche noch etwa zwanzig Minuten, weil ich den falschen Bus genommen habe.",
+    "Ich brauche noch etwa 20 Minuten, weil ich den falschen Bus genommen habe."
+   ],
+   [
+    "Es ist manchmal schwer, weil das Verb am Ende steht, aber ich schaffe es.",
+    "Es ist manchmal schwer, weil das Färb am Ende steht, aber ich schaffe es."
+   ],
+   [
+    "Ich übe jeden Tag, weil ich gut sprechen will.",
+    "Ich über jeden Tag, weil ich gut sprechen will."
+   ],
+   [
+    "Ich brauche etwa zwanzig Minuten.",
+    "Ich brauche etwa 20 Minuten."
+   ]
+  ]
+ }
+]

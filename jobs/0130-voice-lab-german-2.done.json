@@ -1,0 +1,16 @@
+{
+ "job": "jobs/0130-voice-lab-german-2.json",
+ "ok": true,
+ "page": "https://pjbran.github.io/sermones-feed/tests/german-voice-2/",
+ "samples": 6,
+ "log": [
+  "== job jobs/0130-voice-lab-german-2.json voice_lab",
+  "lab ok: 1 · The voice you have now (Kerstin) 15/334 word errors",
+  "lab ok: 2 · New woman A 5/334 word errors",
+  "lab ok: 3 · New woman B 5/334 word errors",
+  "lab ok: 4 · New woman C 5/334 word errors",
+  "lab ok: 5 · New woman D 5/334 word errors",
+  "lab ok: 6 · New woman E 10/334 word errors"
+ ],
+ "at": "2026-12-27T06:27:41+00:00"
+}
