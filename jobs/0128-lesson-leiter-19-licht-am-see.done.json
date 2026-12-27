@@ -1,0 +1,14 @@
+{
+ "job": "jobs/0128-lesson-leiter-19-licht-am-see.json",
+ "ok": true,
+ "files": [
+  "bonus-leiter-19-licht-am-see.mp3"
+ ],
+ "minutes": 38.3,
+ "minutes_pass1": 24.6,
+ "log": [
+  "== job jobs/0128-lesson-leiter-19-licht-am-see.json lesson",
+  "built bonus-leiter-19-licht-am-see.mp3 38.3 min"
+ ],
+ "at": "2026-12-27T03:31:10+00:00"
+}
