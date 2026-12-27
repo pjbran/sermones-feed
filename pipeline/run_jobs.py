@@ -767,6 +767,46 @@ def save_show_track(x, show, slug, title, summary, bitrate, artist, genre='Relig
     return fn
 
 
+def run_lesson(job):
+    """27 Dec 2026 (his ask: "English to German useful sentences in the structure of a dialogue ... pyramids ... a short
+    story after every set"): a GERMAN lesson with TWO German speakers, free voices. lines = ['en', English] (English only,
+    pass 1) | ['t', English, German, who] (a title, longer pauses) | ['p', English, German, who] | ['p1t', ...] (a title
+    said only in pass 1). who = a key of "voices_de". Pass 1 = English then German; pass 2 = all the German again, once.
+    One file, main feed (save_track). Plain German text to the voice; the lean mixer (long tracks)."""
+    import free_tts
+    ven = job.get('voice_en', 'en_GB-jenny_dioco-medium'); V = job['voices_de']
+    sp = float(job.get('english_speed', ENGLISH_SPEED)); ls = float(job.get('speed_de', 1.0))
+    os.makedirs('clips/free', exist_ok=True)
+    def fclip(voice, text, scale=1.0):
+        k = f'{voice}|{text}' if scale == 1.0 else f'{voice}|{text}|{scale}'
+        w = f'clips/free/{hashlib.sha1(k.encode()).hexdigest()[:16]}.wav'
+        if not os.path.exists(w):
+            free_tts.say(voice, text, w, length_scale=scale)
+        return audio.norm(audio.trim(audio.load(w), thr_db=-55, pad=0.12))   # gentle trim: never touches speech
+    def build(pass2):
+        seq = []
+        for ln in job['lines']:
+            kind = ln[0]
+            if pass2 and kind in ('en', 'p1t'):
+                continue
+            if kind != 'p' and seq:
+                seq[-1] = (seq[-1][0], max(seq[-1][1], 1.8))
+            if kind == 'en':
+                seq.append((audio.tempo(fclip(ven, ln[1]), sp), 1.0)); continue
+            _, e, t, who = ln
+            if not pass2:
+                seq.append((audio.tempo(fclip(ven, e), sp), job.get('pause_after_english', 0.45)))
+            seq.append((fclip(V[who], t, ls), 1.2 if kind != 'p' else job.get('pause_german', 0.8 if not pass2 else 0.6)))
+        return seq
+    seq = build(False); seq[-1] = (seq[-1][0], 3.0); n1 = len(seq)
+    if job.get('second_pass', True):
+        seq += build(True)
+    voice, ev = audio.sequence(seq); p1 = round(ev[n1 - 1][1] / 60, 1); del seq
+    x = audio.mix_music_lean(voice, ev, MUSIC.get(job.get('music', 'v5')), job.get('music_level_db', -9), job.get('music_dip_db', 7))
+    fn = save_track(x, job['slug'], job['title'], job.get('summary', ''))
+    return {'files': [fn], 'minutes': round(len(x) / audio.SR / 60, 1), 'minutes_pass1': p1}
+
+
 def run_bible(job):
     """Patrick, 28 Oct: "the Gospel of Matthew, English and Latin ... alternating verses ... and a Latin-only one ...
     whatever is equivalent to 15 minutes of Latin". Vulgate (Clementine) + Douay-Rheims (its English translation),
@@ -1228,7 +1268,7 @@ def main():
         log('== job', jp, job.get('type'))
         res = {'job': jp, 'ok': False}
         try:
-            res.update({'audition': run_audition, 'test': run_test, 'drill': run_drill, 'migrate': run_migrate, 'credits': run_credits, 'to_pages': run_to_pages, 'voice_samples': run_voice_samples, 'bible': run_bible, 'redo_latin': run_redo_latin, 'merge': run_merge, 'kids': run_kids, 'grammar': run_grammar, 'speed_samples': run_speed_samples, 'news': run_news, 'book': run_book}.get(job['type'], run_episode)(job)); res['ok'] = True
+            res.update({'audition': run_audition, 'test': run_test, 'drill': run_drill, 'migrate': run_migrate, 'credits': run_credits, 'to_pages': run_to_pages, 'voice_samples': run_voice_samples, 'bible': run_bible, 'redo_latin': run_redo_latin, 'merge': run_merge, 'kids': run_kids, 'grammar': run_grammar, 'speed_samples': run_speed_samples, 'news': run_news, 'book': run_book, 'lesson': run_lesson}.get(job['type'], run_episode)(job)); res['ok'] = True
         except Exception as e:
             res['error'] = repr(e); log(traceback.format_exc())
         res['log'] = el.LOG[-200:]

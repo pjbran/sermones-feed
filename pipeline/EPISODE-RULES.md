@@ -159,3 +159,9 @@ His strong words get no points. They are the glue and they come back anyway.
 - Same line kinds (`pl`, `spl`, `p1pl`: English, then German), same two passes (all lines, then the German alone), same feed (`news/`), same file names (`acta-<date>.mp3`). English +30% as before.
 - Job key `"test": "<name>"` (+ `"name"`): a sound test. It writes `tests/<name>/<name of the sample>.mp3` and `index.html`. It does not touch the feed or `news/episodes.json`.
 - A Latin news job (no `lang`) is unchanged.
+
+## German lessons: dialogue pyramids + a story (27 Dec 2026)
+- His ask: "English to German useful sentences in the structure of a dialogue ... pyramids, like we used to do ... after every set of like 20 to 40 sentences ... a short story ... a mixture of common vocabulary and vocabulary that I'm using ... between 30 and 60 minutes".
+- Job `"type": "lesson"` (run_lesson): two German speakers (`voices_de` F / M), lines `en` · `t` · `p` · `p1t`. Pass 1 English → German, pass 2 all the German once. Main feed, title "Ladder N · Deutsch · …".
+- One set = 8 turns (each turn a small pyramid) → the 8 peaks in a row as the real dialogue → one part of a continuing story (cliffhanger). One English line names the grammar of the set in real terms, with no German words in it (the English voice garbles them).
+- Targets = his most missed cards (account note `de-verba-recent`), 3+ times each. Past = Perfekt; simple past only war, hatte, konnte, musste, wollte. Model: `drafts/leiter-19.py`.
