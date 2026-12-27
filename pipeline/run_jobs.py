@@ -776,6 +776,9 @@ def run_voice_lab(job):
     subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'faster-whisper'], check=True)
     from faster_whisper import WhisperModel
     asr = WhisperModel(job.get('asr', 'small'), device='cpu', compute_type='int8')
+    import numpy as np
+    pcm16 = lambda w: np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', w, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'],
+                                    capture_output=True, check=True).stdout, '<i2').astype(np.float32) / 32768   # not through PyAV (version clash)
     W = lambda t: re.findall(r'[^\W_]+', t.lower())
     def raw(voice, text):
         w = f"clips/free/lab-{hashlib.sha1(f'{voice}|{text}'.encode()).hexdigest()[:16]}.wav"
@@ -793,7 +796,7 @@ def run_voice_lab(job):
             bad, tot, miss, secs = 0, 0, [], 0.0
             for d in job['check']:
                 w = raw(smp['voice'], d); secs += len(audio.load(w)) / audio.SR
-                got = ' '.join(s.text for s in asr.transcribe(w, language='de', beam_size=5)[0])
+                got = ' '.join(s.text for s in asr.transcribe(pcm16(w), language='de', beam_size=5)[0])
                 a, b = W(d), W(got); ok = sum(m.size for m in difflib.SequenceMatcher(None, a, b, False).get_matching_blocks())
                 bad += max(len(a), len(b)) - ok; tot += len(a)
                 if a != b: miss.append([d, got.strip()])
