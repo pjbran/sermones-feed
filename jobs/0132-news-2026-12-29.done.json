@@ -1,0 +1,13 @@
+{
+ "job": "jobs/0132-news-2026-12-29.json",
+ "ok": true,
+ "files": [
+  "acta-2026-12-29.mp3"
+ ],
+ "minutes": 28.9,
+ "log": [
+  "== job jobs/0132-news-2026-12-29.json news",
+  "built news acta-2026-12-29.mp3 28.9 min"
+ ],
+ "at": "2026-12-28T18:39:49+00:00"
+}
